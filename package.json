@@ -1,0 +1,19 @@
+{
+  "name": "@igcards/proof-of-balance",
+  "version": "1.0.0",
+  "description": "Binary SHA-256 Merkle Balance State Tree Specification & Client-Side Inclusion Proof Verifier for IG Card Nigeria (igcards.ng)",
+  "type": "module",
+  "main": "./src/merkle-verifier.mjs",
+  "bin": {
+    "igcard-verify-balance": "./bin/verify-balance.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IGCards/igcard-proof-of-balance.git"
+  },
+  "homepage": "https://igcards.ng/whitepaper",
+  "license": "Apache-2.0"
+}

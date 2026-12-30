@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "note": "Synthetic anonymized sample vector \u2014 contains zero real customer data.",
+  "epoch": 42,
+  "accountUid": "a19f03c2e4810b77",
+  "availableCreditsMils": 150000,
+  "frozenBonusMils": 15000,
+  "ledgerNetMils": 150000,
+  "leafPayload": "IGCARD-MERKLE-LEAF-V1|ACCT_UID:a19f03c2e4810b77|AVAIL_MILS:150000|FROZEN_MILS:15000|LEDGER_NET_MILS:150000",
+  "leafSha256": "874fce618f4b85be6ee0b0cc8e3ab240c15a57647c3d41673d317a02dda7b168",
+  "siblings": [
+    {
+      "position": "right",
+      "hash": "733ac8f2c956d3316d866e382905be1e59c4e051fb50371b91894069c9ba6a29"
+    },
+    {
+      "position": "right",
+      "hash": "1bdbf62e8069a4e2c52bb903d81669bd4a8fd211fddd6551331caf87fb8fdf63"
+    }
+  ],
+  "expectedMerkleRoot": "0x0615df5d7ffd112d2ac65a88f04302eb8356b52a4eafca1db9e714a51c3036cc"
+}
